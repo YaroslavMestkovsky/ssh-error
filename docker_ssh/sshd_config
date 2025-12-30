@@ -1,0 +1,5 @@
+# /path/to/docker_ssh/sshd_config
+AcceptEnv LANG LC_*
+PermitUserEnvironment yes
+PrintMotd no
+Subsystem sftp /usr/lib/openssh/sftp-server
